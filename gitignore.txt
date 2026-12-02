@@ -1,0 +1,5 @@
+*.exe
+*.out
+*.o
+bank_app
+accounts.txt
